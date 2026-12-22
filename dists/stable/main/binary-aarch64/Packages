@@ -1,3 +1,16 @@
+Package: ersh
+Version: 0.1.0
+Architecture: aarch64
+Maintainer: forraarena <forraarena@users.noreply.github.com>
+Installed-Size: 6496
+Homepage: https://github.com/forraarena/termux-repo
+Description: Eksekrel Shell: pure-Rust interactive and scripting shell with fish-like UX and Bash compatibility
+Filename: pool/main/e/ersh/ersh_0.1.0_aarch64.deb
+Size: 2966762
+MD5sum: 42f21641a5bd6779194c2bee281e7324
+SHA1: cd56dca60bbe4010997a18756468cc732bca1c36
+SHA256: 2e819674ae7ea82423324e1aee509245f97963edf65af0c9dfaee6b383991569
+
 Package: renpy-suite
 Version: 0.1.0
 Architecture: aarch64
