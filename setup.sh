@@ -10,7 +10,7 @@ echo "deb [trusted=yes] https://forraarena.github.io/termux-repo stable main" > 
 if command -v pkg >/dev/null 2>&1; then
   pkg update -y
   echo ""
-  echo "Done! Now run: pkg install renpy-suite"
+  echo "Done! Now run: pkg install renpy-suite ersh"
 else
   echo "Added ${LIST_DIR}/renpy-suite.list"
 fi
