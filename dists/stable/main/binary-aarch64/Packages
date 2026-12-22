@@ -12,16 +12,16 @@ SHA1: cd56dca60bbe4010997a18756468cc732bca1c36
 SHA256: 2e819674ae7ea82423324e1aee509245f97963edf65af0c9dfaee6b383991569
 
 Package: renpy-suite
-Version: 0.1.0
+Version: 0.2.0
 Architecture: aarch64
 Maintainer: forraarena <forraarena@users.noreply.github.com>
-Installed-Size: 53157
+Installed-Size: 53168
 Recommends: unrar, p7zip
 Homepage: https://github.com/forraarena/termux-repo
 Description: TUI & CLI toolkit for porting, OBB-decoupling, patching, and redirecting Ren'Py Android games
-Filename: pool/main/r/renpy-suite/renpy-suite_0.1.0_aarch64.deb
-Size: 51283654
-MD5sum: 89322d1ea014972ed5768e185e87eb36
-SHA1: f43ef928058b4e487ccc0e8fc6551d0b7a888369
-SHA256: 8994a3d320bca5b82ca5f31b6fcedf24d475498df0c175543ad22cf6052a2416
+Filename: pool/main/r/renpy-suite/renpy-suite_0.2.0_aarch64.deb
+Size: 51289416
+MD5sum: 6aae87865c76832ea99c496baae0677c
+SHA1: 93bd6cb461e47eb188efa087ce81d0e537cd5329
+SHA256: bf35f890ed949c3dd879f98198f0129891536fab2ab73c3ce6bfe0972d0b0a95
 
