@@ -1,17 +1,17 @@
-Origin: renpy-suite
-Label: renpy-suite
+Origin: forraarena Termux Repo
+Label: termux-repo
 Suite: stable
 Codename: stable
-Date: Tue, 22 Dec 2026 10:57:47 +0000
+Date: Sat, 26 Dec 2026 08:29:10 GMT
 Architectures: aarch64
 Components: main
-Description: forraarena Termux APT Repository
+Description: Self-hosted Termux APT repository for renpy-suite and ersh
 MD5Sum:
- 8f0f3d90e23c6cb5d47508e1c6a2da6a             1089 main/binary-aarch64/Packages
- 1ad0ef0fb5e3cf405981e6756700ee69              615 main/binary-aarch64/Packages.gz
+ bac24d1cca4f9e540856e43db83e212a             1106 main/binary-aarch64/Packages
+ 4bc755329645de0eb9c13627d47b21dd              631 main/binary-aarch64/Packages.gz
 SHA1:
- d67373debd13b57d72294a03121b1fc589a9090c             1089 main/binary-aarch64/Packages
- 498c5adf1241f8e9f8c5cefeb355777076d8b71c              615 main/binary-aarch64/Packages.gz
+ 4ab8352f9565c783a9b81fa8c943ddbeababc959             1106 main/binary-aarch64/Packages
+ f52e62cf10a2376f134dc514cfa5feb98af32b0f              631 main/binary-aarch64/Packages.gz
 SHA256:
- 75458e56e4de467d837dbed58ae8e80958c3629d7b2407ed25ec34bf95a5405f             1089 main/binary-aarch64/Packages
- 88416da0af496a365afb4202e7d4351f08182cbb8e9a7c96c2366a1d30114326              615 main/binary-aarch64/Packages.gz
+ 2214411547ce9f649fc408490b9585c1bf0a34faf6541ef8c5146d3bce2d3023             1106 main/binary-aarch64/Packages
+ ff3bdab1423d2b367de6f4497395244f80d6e796e618ad16f980fbc354e96d21              631 main/binary-aarch64/Packages.gz
